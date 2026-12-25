@@ -1,0 +1,387 @@
+timestamp,agent.name,rule.description,rule.level,rule.id
+"Dec 23, 2026 @ 21:37:20.796",Windows-Host,Windows System error event,5,61102
+"Dec 23, 2026 @ 21:33:15.967",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 21:33:15.945",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 21:23:18.512",Windows-Host,Name resolution for the name signaler-pa.clients6.google.com timed out,5,61109
+"Dec 23, 2026 @ 21:19:10.892",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 21:19:08.721",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 21:19:06.101",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 21:18:51.666",Windows-Host,Windows application error event.,9,60602
+"Dec 23, 2026 @ 21:18:51.615",Windows-Host,Windows application error event.,9,60602
+"Dec 23, 2026 @ 21:18:51.536",Windows-Host,Windows application error event.,9,60602
+"Dec 23, 2026 @ 21:16:38.668",Windows-Host,Name resolution for the name web.whatsapp.com timed out,5,61109
+"Dec 23, 2026 @ 21:16:28.070",Windows-Host,Name resolution for the name web.whatsapp.com timed out,5,61109
+"Dec 23, 2026 @ 21:07:12.126",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 21:06:09.783",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 20:56:45.562",Windows-Host,Name resolution for the name web.whatsapp.com timed out,5,61109
+"Dec 23, 2026 @ 20:39:43.610",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 20:39:11.611",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 20:38:39.616",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 20:34:56.558",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 20:34:24.564",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 20:33:52.557",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 20:33:20.443",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 20:33:20.434",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 20:31:43.309",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 20:26:37.681",Windows-Host,Name resolution for the name web.whatsapp.com timed out,5,61109
+"Dec 23, 2026 @ 19:57:18.205",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 19:56:44.526",Windows-Host,Name resolution for the name web.whatsapp.com timed out,5,61109
+"Dec 23, 2026 @ 19:56:15.809",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 19:50:25.292",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 19:49:22.831",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 19:34:45.820",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 19:34:13.819",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 19:33:41.751",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 19:33:41.704",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 19:26:40.267",Windows-Host,Name resolution for the name oauthaccountmanager.googleapis.com timed out,5,61109
+"Dec 23, 2026 @ 19:19:17.399",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 18:56:41.883",Windows-Host,Name resolution for the name web.whatsapp.com timed out,5,61109
+"Dec 23, 2026 @ 18:34:13.597",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 18:33:41.514",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 18:33:41.470",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 18:26:47.628",Windows-Host,Name resolution for the name web.whatsapp.com timed out,5,61109
+"Dec 23, 2026 @ 18:21:24.278",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 18:20:51.944",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 18:11:00.737",Windows-Host,Name resolution for the name www.googleapis.com timed out,5,61109
+"Dec 23, 2026 @ 18:02:35.453",Kali-Target,USB device disconnected,3,81102
+"Dec 23, 2026 @ 17:18:27.760",Kali-Target,syslog: User missed the password more than one time,10,2502
+"Dec 23, 2026 @ 17:18:25.755",Kali-Target,sshd: brute force trying to get access to the system. Non existent user.,10,5712
+"Dec 23, 2026 @ 17:18:17.752",Kali-Target,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 23, 2026 @ 17:18:15.752",Kali-Target,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 23, 2026 @ 17:18:13.752",Kali-Target,PAM: User login failed.,5,5503
+"Dec 23, 2026 @ 17:18:11.714",Kali-Target,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 23, 2026 @ 17:17:53.688",Kali-Target,syslog: User missed the password more than one time,10,2502
+"Dec 23, 2026 @ 17:17:53.685",Kali-Target,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 23, 2026 @ 17:17:49.674",Kali-Target,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 23, 2026 @ 17:17:41.527",Kali-Target,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 23, 2026 @ 17:17:39.510",Kali-Target,PAM: User login failed.,5,5503
+"Dec 23, 2026 @ 17:17:33.503",Kali-Target,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 23, 2026 @ 17:06:29.366",Kali-Target,Listened ports status (netstat) changed (new port opened or closed).,7,533
+"Dec 23, 2026 @ 17:06:07.478",Kali-Target,PAM: Login session opened.,3,5501
+"Dec 23, 2026 @ 17:06:07.478",Kali-Target,PAM: Login session closed.,3,5502
+"Dec 23, 2026 @ 17:06:07.423",Kali-Target,Successful sudo to ROOT executed.,3,5402
+"Dec 23, 2026 @ 17:04:57.281",Kali-Target,PAM: Login session opened.,3,5501
+"Dec 23, 2026 @ 17:04:57.281",Kali-Target,PAM: Login session closed.,3,5502
+"Dec 23, 2026 @ 17:04:57.224",Kali-Target,Successful sudo to ROOT executed.,3,5402
+"Dec 23, 2026 @ 17:03:14.996",Kali-Target,PAM: Login session closed.,3,5502
+"Dec 23, 2026 @ 17:03:13.052",Kali-Target,PAM: Login session opened.,3,5501
+"Dec 23, 2026 @ 17:03:12.990",Kali-Target,Successful sudo to ROOT executed.,3,5402
+"Dec 23, 2026 @ 16:38:12.263",wazuh-server,Wazuh server started.,3,502
+"Dec 23, 2026 @ 16:38:09.227",Windows-Host,Windows System error event,5,61102
+"Dec 23, 2026 @ 16:38:09.192",Windows-Host,Windows System error event,5,61102
+"Dec 23, 2026 @ 16:38:06.899",Kali-Target,PAM: Login session closed.,3,5502
+"Dec 23, 2026 @ 16:38:06.023",Kali-Target,PAM: Login session opened.,3,5501
+"Dec 23, 2026 @ 16:38:05.993",Kali-Target,PAM: Login session closed.,3,5502
+"Dec 23, 2026 @ 16:38:05.993",Kali-Target,PAM: Login session opened.,3,5501
+"Dec 23, 2026 @ 16:38:05.993",Kali-Target,PAM: Login session closed.,3,5502
+"Dec 23, 2026 @ 16:38:05.345",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 16:38:05.257",Kali-Target,Host-based anomaly detection event (rootcheck).,7,510
+"Dec 23, 2026 @ 16:38:05.246",Kali-Target,Host-based anomaly detection event (rootcheck).,7,510
+"Dec 23, 2026 @ 16:38:05.208",Kali-Target,Host-based anomaly detection event (rootcheck).,7,510
+"Dec 23, 2026 @ 16:38:05.199",Kali-Target,Host-based anomaly detection event (rootcheck).,7,510
+"Dec 23, 2026 @ 16:38:05.172",Kali-Target,Host-based anomaly detection event (rootcheck).,7,510
+"Dec 23, 2026 @ 16:38:05.152",Kali-Target,Host-based anomaly detection event (rootcheck).,7,510
+"Dec 23, 2026 @ 16:38:05.032",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 16:38:00.931",Kali-Target,Wazuh agent started.,3,503
+"Dec 23, 2026 @ 16:24:54.327",Windows-Host,Service startup type was changed,3,61104
+"Dec 23, 2026 @ 16:24:31.542",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 16:22:39.264",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 16:20:27.455",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 16:19:18.441",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 16:17:48.626",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 16:16:16.018",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 16:14:33.250",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 16:12:33.482",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 14:18:47.611",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 14:06:13.101",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 13:55:38.531",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 13:55:37.291",Windows-Host,Service startup type was changed,3,61104
+"Dec 23, 2026 @ 13:55:29.288",Windows-Host,New Windows Service Created,5,61138
+"Dec 23, 2026 @ 13:55:22.085",Windows-Host,Service startup type was changed,3,61104
+"Dec 23, 2026 @ 13:52:56.303",Windows-Host,Service startup type was changed,3,61104
+"Dec 23, 2026 @ 13:51:25.569",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 13:49:53.510",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 13:46:19.005",Windows-Host,The database engine attached a database.,3,60798
+"Dec 23, 2026 @ 13:46:18.993",Windows-Host,The database engine has completed recovery steps.,3,60809
+"Dec 23, 2026 @ 13:46:18.987",Windows-Host,The database engine is replaying log file C:\Winnt\system32\wins\j50.log.,3,60808
+"Dec 23, 2026 @ 13:46:18.976",Windows-Host,The database engine is starting a new instance.,3,60805
+"Dec 23, 2026 @ 13:46:18.975",Windows-Host,The database engine is initiating recovery steps.,3,60807
+"Dec 23, 2026 @ 13:46:18.967",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 13:46:18.721",Windows-Host,Special privileges assigned to new logon.,3,67028
+"Dec 23, 2026 @ 13:46:18.719",Windows-Host,Windows Workstation Logon Success,3,60118
+"Dec 23, 2026 @ 13:46:18.717",Windows-Host,Windows Workstation Logon Success,3,60118
+"Dec 23, 2026 @ 13:46:18.639",Windows-Host,SessionEnv was unavailable to handle a notification event.,5,60775
+"Dec 23, 2026 @ 13:46:18.594",Windows-Host,SessionEnv was unavailable to handle a critical notification event.,7,60776
+"Dec 23, 2026 @ 13:46:02.804",wazuh-server,Wazuh server started.,3,502
+"Dec 23, 2026 @ 13:37:51.138",Windows-Host,Non service account logged off.,3,67023
+"Dec 23, 2026 @ 13:37:51.078",Windows-Host,Non service account logged off.,3,67023
+"Dec 23, 2026 @ 13:37:51.077",Windows-Host,Special privileges assigned to new logon.,3,67028
+"Dec 23, 2026 @ 13:37:51.077",Windows-Host,Non service account logged off.,3,67023
+"Dec 23, 2026 @ 13:37:51.070",Windows-Host,Special privileges assigned to new logon.,3,67028
+"Dec 23, 2026 @ 13:37:51.068",Windows-Host,Non network or service local logon.,3,67022
+"Dec 23, 2026 @ 13:37:51.065",Windows-Host,Non network or service local logon.,3,67022
+"Dec 23, 2026 @ 13:37:51.061",Windows-Host,Non network or service local logon.,3,67022
+"Dec 23, 2026 @ 13:35:43.849",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 13:35:43.849",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 13:35:42.543",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 13:35:42.543",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 13:35:39.425",Windows-Host,Windows application error event.,9,60602
+"Dec 23, 2026 @ 13:35:39.425",Windows-Host,Windows application error event.,9,60602
+"Dec 23, 2026 @ 13:35:39.037",Windows-Host,Windows application error event.,9,60602
+"Dec 23, 2026 @ 13:35:39.037",Windows-Host,Windows application error event.,9,60602
+"Dec 23, 2026 @ 13:35:37.631",Windows-Host,Windows System error event,5,61102
+"Dec 23, 2026 @ 13:35:37.631",Windows-Host,Windows System error event,5,61102
+"Dec 23, 2026 @ 13:35:37.631",Windows-Host,Windows System error event,5,61102
+"Dec 23, 2026 @ 13:35:37.631",Windows-Host,Windows System error event,5,61102
+"Dec 23, 2026 @ 13:34:59.710",Windows-Host,Service startup type was changed,3,61104
+"Dec 23, 2026 @ 13:34:59.710",Windows-Host,Service startup type was changed,3,61104
+"Dec 23, 2026 @ 13:19:54.781",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 13:19:54.781",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 13:19:51.021",Windows-Host,Windows application error event.,9,60602
+"Dec 23, 2026 @ 13:19:51.021",Windows-Host,Windows application error event.,9,60602
+"Dec 23, 2026 @ 13:08:18.706",Windows-Host,Service startup type was changed,3,61104
+"Dec 23, 2026 @ 13:08:18.706",Windows-Host,Service startup type was changed,3,61104
+"Dec 23, 2026 @ 12:55:21.908",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 12:55:21.908",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 12:55:19.047",Windows-Host,Windows application error event.,9,60602
+"Dec 23, 2026 @ 12:55:19.047",Windows-Host,Windows application error event.,9,60602
+"Dec 23, 2026 @ 12:55:18.936",Windows-Host,The process was terminated due to an unhandled exception.,9,61017
+"Dec 23, 2026 @ 12:55:18.936",Windows-Host,The process was terminated due to an unhandled exception.,9,61017
+"Dec 23, 2026 @ 12:55:18.618",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 12:55:18.618",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 12:55:10.341",Windows-Host,Windows application error event.,9,60602
+"Dec 23, 2026 @ 12:55:10.341",Windows-Host,Windows application error event.,9,60602
+"Dec 23, 2026 @ 12:55:10.225",Windows-Host,The process was terminated due to an unhandled exception.,9,61017
+"Dec 23, 2026 @ 12:55:10.225",Windows-Host,The process was terminated due to an unhandled exception.,9,61017
+"Dec 23, 2026 @ 12:55:04.478",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 12:55:04.478",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 12:55:01.274",Windows-Host,Windows application error event.,9,60602
+"Dec 23, 2026 @ 12:55:01.274",Windows-Host,Windows application error event.,9,60602
+"Dec 23, 2026 @ 12:55:01.157",Windows-Host,The process was terminated due to an unhandled exception.,9,61017
+"Dec 23, 2026 @ 12:55:01.157",Windows-Host,The process was terminated due to an unhandled exception.,9,61017
+"Dec 23, 2026 @ 12:55:00.743",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 12:55:00.743",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 12:54:53.516",Windows-Host,Windows application error event.,9,60602
+"Dec 23, 2026 @ 12:54:53.516",Windows-Host,Windows application error event.,9,60602
+"Dec 23, 2026 @ 12:54:53.202",Windows-Host,The process was terminated due to an unhandled exception.,9,61017
+"Dec 23, 2026 @ 12:54:53.202",Windows-Host,The process was terminated due to an unhandled exception.,9,61017
+"Dec 23, 2026 @ 12:54:17.554",Windows-Host,Service startup type was changed,3,61104
+"Dec 23, 2026 @ 12:54:17.554",Windows-Host,Service startup type was changed,3,61104
+"Dec 23, 2026 @ 12:42:13.456",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 12:42:13.456",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 12:42:13.454",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 12:42:13.454",Windows-Host,Summary event of the report's signatures.,4,60608
+"Dec 23, 2026 @ 12:09:41.494",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 12:09:41.494",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 11:43:03.969",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 11:43:03.969",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 11:23:48.323",Windows-Host,Service startup type was changed,3,61104
+"Dec 23, 2026 @ 11:23:48.323",Windows-Host,Service startup type was changed,3,61104
+"Dec 23, 2026 @ 11:21:46.928",Windows-Host,Windows application error event.,9,60602
+"Dec 23, 2026 @ 11:21:46.928",Windows-Host,Windows application error event.,9,60602
+"Dec 23, 2026 @ 11:21:46.925",Windows-Host,Windows application error event.,9,60602
+"Dec 23, 2026 @ 11:21:46.925",Windows-Host,Windows application error event.,9,60602
+"Dec 23, 2026 @ 11:21:46.923",Windows-Host,Windows application error event.,9,60602
+"Dec 23, 2026 @ 11:21:46.923",Windows-Host,Windows application error event.,9,60602
+"Dec 23, 2026 @ 11:21:46.922",Windows-Host,Windows application error event.,9,60602
+"Dec 23, 2026 @ 11:21:46.922",Windows-Host,Windows application error event.,9,60602
+"Dec 23, 2026 @ 11:21:46.305",Windows-Host,System time changed,5,60132
+"Dec 23, 2026 @ 11:21:46.305",Windows-Host,System time changed,5,60132
+"Dec 23, 2026 @ 11:20:58.498",Windows-Host,Non service account logged off.,3,67023
+"Dec 23, 2026 @ 11:20:58.498",Windows-Host,Non service account logged off.,3,67023
+"Dec 23, 2026 @ 11:20:58.497",Windows-Host,Non service account logged off.,3,67023
+"Dec 23, 2026 @ 11:20:58.497",Windows-Host,Non service account logged off.,3,67023
+"Dec 23, 2026 @ 11:20:58.468",Windows-Host,Special privileges assigned to new logon.,3,67028
+"Dec 23, 2026 @ 11:20:58.468",Windows-Host,Special privileges assigned to new logon.,3,67028
+"Dec 23, 2026 @ 11:20:58.377",Windows-Host,Windows Workstation Logon Success,3,60118
+"Dec 23, 2026 @ 11:20:58.377",Windows-Host,Windows Workstation Logon Success,3,60118
+"Dec 23, 2026 @ 11:20:58.366",Windows-Host,Windows Workstation Logon Success,3,60118
+"Dec 23, 2026 @ 11:20:58.366",Windows-Host,Windows Workstation Logon Success,3,60118
+"Dec 23, 2026 @ 11:06:10.011",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 11:06:10.011",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 11:04:01.739",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 11:04:01.739",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 11:03:11.564",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 11:03:11.564",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 11:03:08.595",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 23, 2026 @ 11:03:08.595",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 23, 2026 @ 11:03:08.580",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 23, 2026 @ 11:03:08.580",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 23, 2026 @ 11:03:08.577",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 23, 2026 @ 11:03:08.577",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 23, 2026 @ 11:03:08.575",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 23, 2026 @ 11:03:08.575",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 23, 2026 @ 11:03:08.572",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 23, 2026 @ 11:03:08.572",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 23, 2026 @ 11:03:08.571",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 23, 2026 @ 11:03:08.571",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 23, 2026 @ 11:03:08.567",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 23, 2026 @ 11:03:08.567",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 23, 2026 @ 11:03:08.567",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 23, 2026 @ 11:03:08.567",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 23, 2026 @ 11:03:07.216",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:07.216",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:07.213",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:07.213",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:07.210",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:07.210",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:07.207",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:03:07.207",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:03:07.204",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:07.204",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:07.202",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:03:07.202",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:07.202",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:03:07.202",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:06.384",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:03:06.384",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:03:06.369",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:03:06.369",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:03:06.339",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:03:06.339",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:03:06.297",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:06.297",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:06.294",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:06.294",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:06.291",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:06.291",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:06.288",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:06.288",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:06.285",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:06.285",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:06.282",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:06.282",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:06.279",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:06.279",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:06.276",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:06.276",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:06.274",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:06.274",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:06.272",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:06.272",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:06.271",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:03:06.271",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:03:06.121",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:06.121",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:06.118",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:03:06.118",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:03:05.722",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 23, 2026 @ 11:03:05.722",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 23, 2026 @ 11:03:05.720",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 23, 2026 @ 11:03:05.720",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 23, 2026 @ 11:03:05.720",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 23, 2026 @ 11:03:05.720",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 23, 2026 @ 11:03:05.679",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:03:05.679",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:03:05.647",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 23, 2026 @ 11:03:05.647",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 23, 2026 @ 11:03:05.593",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:03:05.593",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:03:05.570",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:05.570",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:05.568",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:03:05.568",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:03:05.565",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:03:05.565",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:05.565",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:05.565",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:03:03.417",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:03:03.417",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:03:03.415",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:03:03.415",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:03:02.367",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:02.367",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:02.367",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:02.367",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:01.367",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:03:01.367",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:03:00.892",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:00.892",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:03:00.889",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:03:00.889",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:02:59.033",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:02:59.033",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:02:57.536",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:02:57.536",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:02:57.535",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:02:57.535",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:02:57.357",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:02:57.357",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:02:57.354",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:02:57.354",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:02:57.350",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:02:57.350",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:02:57.348",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:02:57.348",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:02:57.345",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:02:57.345",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:02:57.342",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:02:57.342",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:02:57.339",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:02:57.339",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:02:57.336",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:02:57.336",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:02:57.333",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:02:57.333",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:02:57.330",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:02:57.330",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:02:57.327",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:02:57.327",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:02:57.324",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:02:57.324",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:02:57.321",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:02:57.321",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:02:57.319",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:02:57.319",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:02:57.317",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:02:57.317",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:02:57.314",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:02:57.314",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:02:57.313",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:02:57.313",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:02:56.954",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:02:56.954",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:02:56.951",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 11:02:56.951",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:02:56.951",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 23, 2026 @ 11:02:56.951",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 23, 2026 @ 03:15:04.352",Windows-Host,Service startup type was changed,3,61104
+"Dec 23, 2026 @ 03:15:04.352",Windows-Host,Service startup type was changed,3,61104
+"Dec 23, 2026 @ 03:15:03.484",Windows-Host,The database engine attached a database.,3,60798
+"Dec 23, 2026 @ 03:15:03.484",Windows-Host,The database engine attached a database.,3,60798
+"Dec 23, 2026 @ 03:15:03.449",Windows-Host,The database engine has completed recovery steps.,3,60809
+"Dec 23, 2026 @ 03:15:03.449",Windows-Host,The database engine has completed recovery steps.,3,60809
+"Dec 23, 2026 @ 03:15:03.447",Windows-Host,The database engine is replaying log file C:\Winnt\system32\wins\j50.log.,3,60808
+"Dec 23, 2026 @ 03:15:03.447",Windows-Host,The database engine is replaying log file C:\Winnt\system32\wins\j50.log.,3,60808
+"Dec 23, 2026 @ 03:15:03.444",Windows-Host,The database engine is initiating recovery steps.,3,60807
+"Dec 23, 2026 @ 03:15:03.444",Windows-Host,The database engine is initiating recovery steps.,3,60807
+"Dec 23, 2026 @ 03:15:03.439",Windows-Host,The database engine is starting a new instance.,3,60805
+"Dec 23, 2026 @ 03:15:03.439",Windows-Host,The database engine is starting a new instance.,3,60805
+"Dec 23, 2026 @ 03:10:32.507",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 03:10:32.507",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 02:49:35.443",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 02:49:35.443",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 02:43:42.517",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 02:43:42.517",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 02:22:48.536",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 02:22:48.536",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 01:49:36.495",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 01:49:36.495",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 01:45:50.574",Windows-Host,Service startup type was changed,3,61104
+"Dec 23, 2026 @ 01:45:50.574",Windows-Host,Service startup type was changed,3,61104
+"Dec 23, 2026 @ 01:44:08.659",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 01:44:08.659",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 01:43:46.318",Windows-Host,Service startup type was changed,3,61104
+"Dec 23, 2026 @ 01:43:46.318",Windows-Host,Service startup type was changed,3,61104
+"Dec 23, 2026 @ 00:43:45.667",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 00:43:45.667",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 22, 2026 @ 23:55:15.319",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 22, 2026 @ 23:39:25.545",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 22, 2026 @ 23:15:13.273",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 22, 2026 @ 22:30:30.979",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 22, 2026 @ 22:22:53.298",Windows-Host,Name resolution for the name ab.chatgpt.com timed out,5,61109
+"Dec 22, 2026 @ 22:21:09.288",Windows-Host,Windows application error event.,9,60602
+"Dec 22, 2026 @ 22:21:09.285",Windows-Host,Windows application error event.,9,60602
+"Dec 22, 2026 @ 22:21:09.284",Windows-Host,Windows application error event.,9,60602
+"Dec 22, 2026 @ 22:21:09.283",Windows-Host,Windows application error event.,9,60602
+"Dec 22, 2026 @ 21:52:31.358",Windows-Host,Service startup type was changed,3,61104
