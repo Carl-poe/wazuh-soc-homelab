@@ -29,10 +29,6 @@ Simulated repeated failed SSH login attempts against a non-existent user (`hacke
 
 ## Artifacts & Screenshots
 - Evidence: [rule-5712-alert.json](labs/01-ssh-brute-force/evidence/rule-5712-alert.json), [ssh-brute-force-events.csv](labs/01-ssh-brute-force/evidence/ssh-brute-force-events.csv)
-- Screenshots:
-  - ![Events Table](labs/01-ssh-brute-force/screenshots/events-table.jpg)
-  - ![Document Details](labs/01-ssh-brute-force/screenshots/document-details-top.png)
-  - ![MITRE and Compliance Fields](labs/01-ssh-brute-force/screenshots/document-details-mitre.jpg)
 
 ## Containment & Remediation Recommendations
 1. **Harden authentication first:** Disable SSH password authentication where key-based auth is feasible, and restrict port `22` to approved management IPs or a VPN/bastion.
