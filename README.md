@@ -27,7 +27,7 @@ Simulated repeated failed SSH login attempts against a non-existent user (`hacke
 - **HIPAA:** `164.312.b`
 - **TSC (SOC 2):** `CC6.1`, `CC6.8`, `CC7.2`, `CC7.3`
 
-## Artifacts & Screenshots
+## Artifacts
 - Evidence: [rule-5712-alert.json](labs/01-ssh-brute-force/evidence/rule-5712-alert.json), [ssh-brute-force-events.csv](labs/01-ssh-brute-force/evidence/ssh-brute-force-events.csv)
 
 ## Containment & Remediation Recommendations
