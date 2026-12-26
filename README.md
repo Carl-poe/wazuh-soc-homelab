@@ -1,4 +1,4 @@
-# Lab 01 Incident Report triage
+# Lab 01: SSH Brute-Force Detection & Triage
 
 ## Environment
 - **SIEM Manager:** Wazuh OVA (`192.168.56.101`, Host-Only)
