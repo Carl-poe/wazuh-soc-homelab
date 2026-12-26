@@ -1,0 +1,40 @@
+timestamp,agent.name,rule.description,rule.level,rule.id
+"Dec 23, 2026 @ 18:02:35.453",Kali-Target,USB device disconnected,3,81102
+"Dec 23, 2026 @ 17:18:27.760",Kali-Target,syslog: User missed the password more than one time,10,2502
+"Dec 23, 2026 @ 17:18:25.755",Kali-Target,sshd: brute force trying to get access to the system. Non existent user.,10,5712
+"Dec 23, 2026 @ 17:18:17.752",Kali-Target,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 23, 2026 @ 17:18:15.752",Kali-Target,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 23, 2026 @ 17:18:13.752",Kali-Target,PAM: User login failed.,5,5503
+"Dec 23, 2026 @ 17:18:11.714",Kali-Target,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 23, 2026 @ 17:17:53.688",Kali-Target,syslog: User missed the password more than one time,10,2502
+"Dec 23, 2026 @ 17:17:53.685",Kali-Target,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 23, 2026 @ 17:17:49.674",Kali-Target,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 23, 2026 @ 17:17:41.527",Kali-Target,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 23, 2026 @ 17:17:39.510",Kali-Target,PAM: User login failed.,5,5503
+"Dec 23, 2026 @ 17:17:33.503",Kali-Target,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 23, 2026 @ 17:06:29.366",Kali-Target,Listened ports status (netstat) changed (new port opened or closed).,7,533
+"Dec 23, 2026 @ 17:06:07.478",Kali-Target,PAM: Login session opened.,3,5501
+"Dec 23, 2026 @ 17:06:07.478",Kali-Target,PAM: Login session closed.,3,5502
+"Dec 23, 2026 @ 17:06:07.423",Kali-Target,Successful sudo to ROOT executed.,3,5402
+"Dec 23, 2026 @ 17:04:57.281",Kali-Target,PAM: Login session opened.,3,5501
+"Dec 23, 2026 @ 17:04:57.281",Kali-Target,PAM: Login session closed.,3,5502
+"Dec 23, 2026 @ 17:04:57.224",Kali-Target,Successful sudo to ROOT executed.,3,5402
+"Dec 23, 2026 @ 17:03:14.996",Kali-Target,PAM: Login session closed.,3,5502
+"Dec 23, 2026 @ 17:03:13.052",Kali-Target,PAM: Login session opened.,3,5501
+"Dec 23, 2026 @ 17:03:12.990",Kali-Target,Successful sudo to ROOT executed.,3,5402
+"Dec 23, 2026 @ 16:38:12.263",wazuh-server,Wazuh server started.,3,502
+"Dec 23, 2026 @ 16:38:09.227",Windows-Host,Windows System error event,5,61102
+"Dec 23, 2026 @ 16:38:09.192",Windows-Host,Windows System error event,5,61102
+"Dec 23, 2026 @ 16:38:06.899",Kali-Target,PAM: Login session closed.,3,5502
+"Dec 23, 2026 @ 16:38:06.023",Kali-Target,PAM: Login session opened.,3,5501
+"Dec 23, 2026 @ 16:38:05.993",Kali-Target,PAM: Login session closed.,3,5502
+"Dec 23, 2026 @ 16:38:05.993",Kali-Target,PAM: Login session opened.,3,5501
+"Dec 23, 2026 @ 16:38:05.993",Kali-Target,PAM: Login session closed.,3,5502
+"Dec 23, 2026 @ 16:38:05.257",Kali-Target,Host-based anomaly detection event (rootcheck).,7,510
+"Dec 23, 2026 @ 16:38:05.246",Kali-Target,Host-based anomaly detection event (rootcheck).,7,510
+"Dec 23, 2026 @ 16:38:05.208",Kali-Target,Host-based anomaly detection event (rootcheck).,7,510
+"Dec 23, 2026 @ 16:38:05.199",Kali-Target,Host-based anomaly detection event (rootcheck).,7,510
+"Dec 23, 2026 @ 16:38:05.172",Kali-Target,Host-based anomaly detection event (rootcheck).,7,510
+"Dec 23, 2026 @ 16:38:05.152",Kali-Target,Host-based anomaly detection event (rootcheck).,7,510
+"Dec 23, 2026 @ 16:38:05.032",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 23, 2026 @ 16:38:00.931",Kali-Target,Wazuh agent started.,3,503
