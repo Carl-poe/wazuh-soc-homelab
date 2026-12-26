@@ -23,8 +23,6 @@ timestamp,agent.name,rule.description,rule.level,rule.id
 "Dec 23, 2026 @ 17:03:13.052",Kali-Target,PAM: Login session opened.,3,5501
 "Dec 23, 2026 @ 17:03:12.990",Kali-Target,Successful sudo to ROOT executed.,3,5402
 "Dec 23, 2026 @ 16:38:12.263",wazuh-server,Wazuh server started.,3,502
-"Dec 23, 2026 @ 16:38:09.227",Windows-Host,Windows System error event,5,61102
-"Dec 23, 2026 @ 16:38:09.192",Windows-Host,Windows System error event,5,61102
 "Dec 23, 2026 @ 16:38:06.899",Kali-Target,PAM: Login session closed.,3,5502
 "Dec 23, 2026 @ 16:38:06.023",Kali-Target,PAM: Login session opened.,3,5501
 "Dec 23, 2026 @ 16:38:05.993",Kali-Target,PAM: Login session closed.,3,5502
@@ -36,5 +34,4 @@ timestamp,agent.name,rule.description,rule.level,rule.id
 "Dec 23, 2026 @ 16:38:05.199",Kali-Target,Host-based anomaly detection event (rootcheck).,7,510
 "Dec 23, 2026 @ 16:38:05.172",Kali-Target,Host-based anomaly detection event (rootcheck).,7,510
 "Dec 23, 2026 @ 16:38:05.152",Kali-Target,Host-based anomaly detection event (rootcheck).,7,510
-"Dec 23, 2026 @ 16:38:05.032",Windows-Host,Software protection service scheduled successfully.,3,60642
 "Dec 23, 2026 @ 16:38:00.931",Kali-Target,Wazuh agent started.,3,503
