@@ -1,35 +1,29 @@
-# Lab 01: SSH Brute-Force Detection & Triage
+# Wazuh SIEM SOC Homelab
 
-## Environment
-- **SIEM Manager:** Wazuh OVA (`192.168.56.101`, Host-Only)
-- **Monitored Endpoint:** `Kali-Target` (Agent `001`, `192.168.56.102`)
-- **Log Source:** `sshd` via `journald`
+A hands-on blue-team homelab documenting detection engineering, alert triage, MITRE ATT&CK mapping, compliance alignment, and sanitized forensic evidence using Wazuh SIEM.
 
-## Summary
-Simulated repeated failed SSH login attempts against a non-existent user (`hacker`) to validate detection rules, correlation thresholds, MITRE ATT&CK enrichment, and compliance mappings.
+## Lab Architecture
 
-## Triage & Disposition
-- **Verdict:** Controlled lab activity / benign test (no compromise).
-- **Context Checks:** Source IP (`192.168.56.102`) matched the lab target host, targeted account (`hacker`) does not exist, and no follow-on session-open events (`5501`) were observed in the burst.
+| Component | Hostname / Role | IP Address | Notes |
+| :--- | :--- | :--- | :--- |
+| **SIEM Manager** | Wazuh OVA | `192.168.56.101` | Host-Only network |
+| **Monitored Endpoint** | `Kali-Target` (Agent `001`) | `192.168.56.102` | `sshd` logs via `journald` |
 
-## Alert & Correlation Details
-- **Primary Rule:** `5712` (Level `10`) — *sshd: brute force trying to get access to the system. Non existent user.*
-- **Frequency:** `8` events correlated (`previous_output` showed attempts across ports `60308` and `39146`)
-- **Supporting Rules:** `5710` (Level 5), `5503` (Level 5), `2502` (Level 10)
-- **Alert ID:** `1798046305.333123` (`wazuh-alerts-4.x-2026.12.23`)
-- **Raw Log:** `Dec 23 17:18:23 kali sshd-session[24651]: Failed password for invalid user hacker from 192.168.56.102 port 39146 ssh2`
+## Completed & Planned Labs
 
-## Threat & Compliance Mapping
-- **MITRE ATT&CK:** `T1110` — Brute Force (*Credential Access*)
-- **NIST 800-53:** `SI.4`, `AU.14`, `AC.7`
-- **PCI DSS:** `11.4`, `10.2.4`, `10.2.5`
-- **GDPR:** `IV_35.7.d`, `IV_32.2`
-- **HIPAA:** `164.312.b`
-- **TSC (SOC 2):** `CC6.1`, `CC6.8`, `CC7.2`, `CC7.3`
+| Lab | Scenario | MITRE ATT&CK | Key Wazuh Rules | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| [Lab 01: SSH Brute-Force Detection & Triage](labs/01-ssh-brute-force/README.md) | Simulated repeated failed SSH logins against a non-existent user (`hacker`) | `T1110` (Brute Force) | `5710`, `5712`, `2502` | Complete |
+| Lab 02: *(TBD)* | File Integrity Monitoring (FIM) or SSH Compromise Correlation | *(TBD)* | *(TBD)* | Planned |
 
-## Artifacts
-- Evidence: [rule-5712-alert.json](labs/01-ssh-brute-force/evidence/rule-5712-alert.json), [ssh-brute-force-events.csv](labs/01-ssh-brute-force/evidence/ssh-brute-force-events.csv)
+## Repository Structure
 
-## Containment & Remediation Recommendations
-1. **Harden authentication first:** Disable SSH password authentication where key-based auth is feasible, and restrict port `22` to approved management IPs or a VPN/bastion.
-2. **Tune automated response second:** Only enable Wazuh Active Response (`firewall-drop`) or `fail2ban` after baselining admin source IPs to avoid self-inflicted lockouts.
+```text
+wazuh-soc-homelab/
+├── README.md
+└── labs/
+    └── 01-ssh-brute-force/
+        ├── README.md
+        └── evidence/
+            ├── rule-5712-alert.json
+            └── ssh-brute-force-events.csv
