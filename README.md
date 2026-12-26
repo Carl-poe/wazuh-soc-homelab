@@ -28,11 +28,11 @@ Simulated repeated failed SSH login attempts against a non-existent user (`hacke
 - **TSC (SOC 2):** `CC6.1`, `CC6.8`, `CC7.2`, `CC7.3`
 
 ## Artifacts & Screenshots
-- Evidence: [rule-5712-alert.json](./evidence/rule-5712-alert.json), [ssh-brute-force-events.csv](./evidence/ssh-brute-force-events.csv)
+- Evidence: [rule-5712-alert.json](labs/01-ssh-brute-force/evidence/rule-5712-alert.json), [ssh-brute-force-events.csv](labs/01-ssh-brute-force/evidence/ssh-brute-force-events.csv)
 - Screenshots:
-  - ![Events Table](./screenshots/events-table.jpg)
-  - ![Document Details](./screenshots/document-details-top.png)
-  - ![MITRE and Compliance Fields](./screenshots/document-details-mitre.jpg)
+  - ![Events Table](labs/01-ssh-brute-force/screenshots/events-table.jpg)
+  - ![Document Details](labs/01-ssh-brute-force/screenshots/document-details-top.png)
+  - ![MITRE and Compliance Fields](labs/01-ssh-brute-force/screenshots/document-details-mitre.jpg)
 
 ## Containment & Remediation Recommendations
 1. **Harden authentication first:** Disable SSH password authentication where key-based auth is feasible, and restrict port `22` to approved management IPs or a VPN/bastion.
