@@ -1,0 +1,115 @@
+{
+  "_index": "wazuh-alerts-4.x-2026.12.27",
+  "_id": "-Lqut6IB4kaqbex_FMBI",
+  "_score": null,
+  "_source": {
+    "syscheck": {
+      "size_before": "16",
+      "uname_after": "root",
+      "mtime_after": "2026-12-27T13:26:03",
+      "size_after": "31",
+      "gid_after": "0",
+      "md5_before": "4840a82be1f86c8ea7f26f51b65b22f3",
+      "sha256_before": "c1105a2ba1b25a04bb72c1c9d4077ba9c063e3d772e6c2860813128c7f68aa83",
+      "mtime_before": "2026-12-27T09:11:01",
+      "mode": "realtime",
+      "path": "/opt/soc-fim-test/config.conf",
+      "sha1_after": "e10dc9ccaad21a31d9f8998e71c3aaae8335f872",
+      "changed_attributes": [
+        "size",
+        "mtime",
+        "md5",
+        "sha1",
+        "sha256"
+      ],
+      "gname_after": "root",
+      "uid_after": "0",
+      "perm_after": "rw-r--r--",
+      "event": "modified",
+      "md5_after": "ebc8f04f825466d5b32931931d46d6ba",
+      "sha1_before": "138e6b9f6d143bc819fde1719cb35fdfd121d76a",
+      "sha256_after": "d7f902d224dcaa1a6eeea6bdaae165c3e57d99bd46cd9656bc6972076d685d72",
+      "inode_after": 4456456
+    },
+    "input": {
+      "type": "log"
+    },
+    "agent": {
+      "ip": "192.168.56.102",
+      "name": "Kali-Target",
+      "id": "001"
+    },
+    "manager": {
+      "name": "wazuh-server"
+    },
+    "rule": {
+      "mail": false,
+      "level": 7,
+      "pci_dss": [
+        "11.5"
+      ],
+      "hipaa": [
+        "164.312.c.1",
+        "164.312.c.2"
+      ],
+      "tsc": [
+        "PI1.4",
+        "PI1.5",
+        "CC6.1",
+        "CC6.8",
+        "CC7.2",
+        "CC7.3"
+      ],
+      "description": "Integrity checksum changed.",
+      "groups": [
+        "ossec",
+        "syscheck",
+        "syscheck_entry_modified",
+        "syscheck_file"
+      ],
+      "nist_800_53": [
+        "SI.7"
+      ],
+      "gdpr": [
+        "II_5.1.f"
+      ],
+      "firedtimes": 2,
+      "mitre": {
+        "technique": [
+          "Stored Data Manipulation"
+        ],
+        "id": [
+          "T1565.001"
+        ],
+        "tactic": [
+          "Impact"
+        ]
+      },
+      "id": "550",
+      "gpg13": [
+        "4.11"
+      ]
+    },
+    "location": "syscheck",
+    "decoder": {
+      "name": "syscheck_integrity_changed"
+    },
+    "id": "1798377963.740235",
+    "full_log": "File '/opt/soc-fim-test/config.conf' modified\nMode: realtime\nChanged attributes: size,mtime,md5,sha1,sha256\nSize changed from '16' to '31'\nOld modification time was: '1798362661', now it is '1798377963'\nOld md5sum was: '4840a82be1f86c8ea7f26f51b65b22f3'\nNew md5sum is : 'ebc8f04f825466d5b32931931d46d6ba'\nOld sha1sum was: '138e6b9f6d143bc819fde1719cb35fdfd121d76a'\nNew sha1sum is : 'e10dc9ccaad21a31d9f8998e71c3aaae8335f872'\nOld sha256sum was: 'c1105a2ba1b25a04bb72c1c9d4077ba9c063e3d772e6c2860813128c7f68aa83'\nNew sha256sum is : 'd7f902d224dcaa1a6eeea6bdaae165c3e57d99bd46cd9656bc6972076d685d72'\n",
+    "timestamp": "2026-12-27T13:26:03.014+0000"
+  },
+  "fields": {
+    "syscheck.mtime_after": [
+      "2026-12-27T13:26:03.000Z"
+    ],
+    "syscheck.mtime_before": [
+      "2026-12-27T09:11:01.000Z"
+    ],
+    "timestamp": [
+      "2026-12-27T13:26:03.014Z"
+    ]
+  },
+  "sort": [
+    1798377963014
+  ]
+}

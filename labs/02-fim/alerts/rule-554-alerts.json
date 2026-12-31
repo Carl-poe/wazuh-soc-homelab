@@ -1,0 +1,90 @@
+{
+  "_index": "wazuh-alerts-4.x-2026.12.27",
+  "_id": "57qot6IB4kaqbex_R8Bl",
+  "_score": 1,
+  "_source": {
+    "syscheck": {
+      "uname_after": "root",
+      "mtime_after": "2026-12-27T13:19:38",
+      "size_after": "11",
+      "gid_after": "0",
+      "mode": "realtime",
+      "path": "/opt/soc-fim-test/api_keys.env",
+      "sha1_after": "26007463f9fccfec252bbbe4cb6938682a2cf61e",
+      "gname_after": "root",
+      "uid_after": "0",
+      "perm_after": "rw-r--r--",
+      "event": "added",
+      "md5_after": "642ed7123b4c72f8f1b61ca6b6756bed",
+      "sha256_after": "63b6be6bb64dc04ae2665482477d4320f9bf82385fca5244c2f36464d2e211e5",
+      "inode_after": 4456457
+    },
+    "agent": {
+      "ip": "192.168.56.102",
+      "name": "Kali-Target",
+      "id": "001"
+    },
+    "manager": {
+      "name": "wazuh-server"
+    },
+    "rule": {
+      "firedtimes": 1,
+      "mail": false,
+      "level": 5,
+      "pci_dss": [
+        "11.5"
+      ],
+      "hipaa": [
+        "164.312.c.1",
+        "164.312.c.2"
+      ],
+      "tsc": [
+        "PI1.4",
+        "PI1.5",
+        "CC6.1",
+        "CC6.8",
+        "CC7.2",
+        "CC7.3"
+      ],
+      "description": "File added to the system.",
+      "groups": [
+        "ossec",
+        "syscheck",
+        "syscheck_entry_added",
+        "syscheck_file"
+      ],
+      "id": "554",
+      "nist_800_53": [
+        "SI.7"
+      ],
+      "gpg13": [
+        "4.11"
+      ],
+      "gdpr": [
+        "II_5.1.f"
+      ]
+    },
+    "decoder": {
+      "name": "syscheck_new_entry"
+    },
+    "full_log": "File '/opt/soc-fim-test/api_keys.env' added\nMode: realtime\n",
+    "input": {
+      "type": "log"
+    },
+    "@timestamp": "2026-12-27T13:19:38.076Z",
+    "location": "syscheck",
+    "id": "1798377578.730863",
+    "timestamp": "2026-12-27T13:19:38.076+0000"
+  },
+  "fields": {
+    "syscheck.mtime_after": [
+      "2026-12-27T13:19:38.000Z"
+    ],
+    "timestamp": [
+      "2026-12-27T13:19:38.076Z"
+    ],
+    "@timestamp": [
+      "2026-12-27T13:19:38.076Z"
+    ]
+  }
+}

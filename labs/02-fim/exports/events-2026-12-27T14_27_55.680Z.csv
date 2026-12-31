@@ -1,0 +1,1848 @@
+timestamp,agent.name,rule.description,rule.level,rule.id
+"Dec 27, 2026 @ 13:30:06.081",Kali-Target,PAM: Login session closed.,3,5502
+"Dec 27, 2026 @ 13:30:06.080",Kali-Target,Successful login during weekend.,9,17102
+"Dec 27, 2026 @ 13:30:06.078",Kali-Target,Successful sudo to ROOT executed.,3,5402
+"Dec 27, 2026 @ 13:30:04.388",Kali-Target,File deleted.,7,553
+"Dec 27, 2026 @ 13:27:35.161",Kali-Target,Successful login during weekend.,9,17102
+"Dec 27, 2026 @ 13:27:35.161",Kali-Target,PAM: Login session closed.,3,5502
+"Dec 27, 2026 @ 13:27:35.115",Kali-Target,Successful sudo to ROOT executed.,3,5402
+"Dec 27, 2026 @ 13:27:34.002",Kali-Target,Integrity checksum changed.,7,550
+"Dec 27, 2026 @ 13:26:04.495",Kali-Target,PAM: Login session closed.,3,5502
+"Dec 27, 2026 @ 13:26:04.491",Kali-Target,PAM: Login session closed.,3,5502
+"Dec 27, 2026 @ 13:26:04.487",Kali-Target,Successful login during weekend.,9,17102
+"Dec 27, 2026 @ 13:26:04.484",Kali-Target,Successful sudo to ROOT executed.,3,5402
+"Dec 27, 2026 @ 13:26:04.482",Kali-Target,Successful login during weekend.,9,17102
+"Dec 27, 2026 @ 13:26:04.482",Kali-Target,Successful sudo to ROOT executed.,3,5402
+"Dec 27, 2026 @ 13:26:03.014",Kali-Target,Integrity checksum changed.,7,550
+"Dec 27, 2026 @ 13:22:39.286",Kali-Target,PAM: Login session closed.,3,5502
+"Dec 27, 2026 @ 13:22:39.284",Kali-Target,Successful login during weekend.,9,17102
+"Dec 27, 2026 @ 13:22:39.283",Kali-Target,Successful sudo to ROOT executed.,3,5402
+"Dec 27, 2026 @ 13:22:36.679",Windows-Host,Service startup type was changed,3,61104
+"Dec 27, 2026 @ 13:20:58.968",Kali-Target,PAM: Login session closed.,3,5502
+"Dec 27, 2026 @ 13:20:58.966",Kali-Target,Successful login during weekend.,9,17102
+"Dec 27, 2026 @ 13:20:58.965",Kali-Target,Successful sudo to ROOT executed.,3,5402
+"Dec 27, 2026 @ 13:20:57.584",Kali-Target,Integrity checksum changed.,7,550
+"Dec 27, 2026 @ 13:20:12.432",Windows-Host,Service startup type was changed,3,61104
+"Dec 27, 2026 @ 13:19:38.727",Kali-Target,PAM: Login session closed.,3,5502
+"Dec 27, 2026 @ 13:19:38.725",Kali-Target,Successful login during weekend.,9,17102
+"Dec 27, 2026 @ 13:19:38.724",Kali-Target,Successful sudo to ROOT executed.,3,5402
+"Dec 27, 2026 @ 13:19:38.076",Kali-Target,File added to the system.,5,554
+"Dec 27, 2026 @ 13:13:09.480",Kali-Target,Successful login during weekend.,9,17102
+"Dec 27, 2026 @ 13:13:09.480",Kali-Target,PAM: Login session closed.,3,5502
+"Dec 27, 2026 @ 13:13:09.429",Kali-Target,Successful sudo to ROOT executed.,3,5402
+"Dec 27, 2026 @ 13:12:35.988",Windows-Host,Service startup type was changed,3,61104
+"Dec 27, 2026 @ 13:12:19.410",Kali-Target,PAM: Login session closed.,3,5502
+"Dec 27, 2026 @ 13:12:16.213",Kali-Target,Host-based anomaly detection event (rootcheck).,7,510
+"Dec 27, 2026 @ 13:12:16.198",Kali-Target,Host-based anomaly detection event (rootcheck).,7,510
+"Dec 27, 2026 @ 13:12:16.159",Kali-Target,Host-based anomaly detection event (rootcheck).,7,510
+"Dec 27, 2026 @ 13:12:16.151",Kali-Target,Host-based anomaly detection event (rootcheck).,7,510
+"Dec 27, 2026 @ 13:12:16.114",Kali-Target,Host-based anomaly detection event (rootcheck).,7,510
+"Dec 27, 2026 @ 13:12:16.100",Kali-Target,Host-based anomaly detection event (rootcheck).,7,510
+"Dec 27, 2026 @ 13:12:14.030",Kali-Target,Wazuh agent started.,3,503
+"Dec 27, 2026 @ 13:10:27.451",Windows-Host,Service startup type was changed,3,61104
+"Dec 27, 2026 @ 12:40:47.313",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 27, 2026 @ 12:33:49.493",Windows-Host,System time changed,5,60132
+"Dec 27, 2026 @ 12:29:47.261",Windows-Host,Service startup type was changed,3,61104
+"Dec 27, 2026 @ 12:23:52.917",Windows-Host,Service startup type was changed,3,61104
+"Dec 27, 2026 @ 12:04:32.766",Windows-Host,Service startup type was changed,3,61104
+"Dec 27, 2026 @ 11:58:38.520",Windows-Host,Service startup type was changed,3,61104
+"Dec 27, 2026 @ 11:49:58.399",Windows-Host,Service startup type was changed,3,61104
+"Dec 27, 2026 @ 11:44:04.152",Windows-Host,Service startup type was changed,3,61104
+"Dec 27, 2026 @ 11:40:44.074",Windows-Host,Service startup type was changed,3,61104
+"Dec 27, 2026 @ 11:34:49.810",Windows-Host,Service startup type was changed,3,61104
+"Dec 27, 2026 @ 11:34:09.733",Windows-Host,Service startup type was changed,3,61104
+"Dec 27, 2026 @ 11:01:08.847",Windows-Host,Service startup type was changed,3,61104
+"Dec 27, 2026 @ 10:30:44.155",Windows-Host,Service startup type was changed,3,61104
+"Dec 27, 2026 @ 10:29:12.207",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 27, 2026 @ 10:28:39.743",Windows-Host,Service startup type was changed,3,61104
+"Dec 27, 2026 @ 10:07:16.248",Windows-Host,Windows System error event,5,61102
+"Dec 27, 2026 @ 09:53:25.657",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 27, 2026 @ 09:52:23.683",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 27, 2026 @ 09:33:10.033",Kali-Target,Wazuh agent stopped.,3,506
+"Dec 27, 2026 @ 09:31:42.169",Kali-Target,PAM: Login session closed.,3,5502
+"Dec 27, 2026 @ 09:22:30.435",Kali-Target,Successful sudo to ROOT executed.,3,5402
+"Dec 27, 2026 @ 09:22:30.435",Kali-Target,Successful login during weekend.,9,17102
+"Dec 27, 2026 @ 09:21:44.260",Kali-Target,PAM: Login session closed.,3,5502
+"Dec 27, 2026 @ 09:18:54.948",Kali-Target,Successful login during weekend.,9,17102
+"Dec 27, 2026 @ 09:18:54.890",Kali-Target,Successful sudo to ROOT executed.,3,5402
+"Dec 27, 2026 @ 09:18:36.798",Kali-Target,PAM: Login session closed.,3,5502
+"Dec 27, 2026 @ 09:18:32.811",Kali-Target,Successful login during weekend.,9,17102
+"Dec 27, 2026 @ 09:18:32.763",Kali-Target,Successful sudo to ROOT executed.,3,5402
+"Dec 27, 2026 @ 09:16:40.289",Kali-Target,PAM: Login session closed.,3,5502
+"Dec 27, 2026 @ 09:15:11.970",Kali-Target,Successful login during weekend.,9,17102
+"Dec 27, 2026 @ 09:15:11.926",Kali-Target,Successful sudo to ROOT executed.,3,5402
+"Dec 27, 2026 @ 09:11:00.514",Kali-Target,PAM: Login session closed.,3,5502
+"Dec 27, 2026 @ 09:11:00.514",Kali-Target,Successful login during weekend.,9,17102
+"Dec 27, 2026 @ 09:11:00.462",Kali-Target,Successful sudo to ROOT executed.,3,5402
+"Dec 27, 2026 @ 09:09:27.872",Kali-Target,PAM: Login session closed.,3,5502
+"Dec 27, 2026 @ 09:09:27.870",Kali-Target,Successful sudo to ROOT executed.,3,5402
+"Dec 27, 2026 @ 09:09:27.870",Kali-Target,Successful login during weekend.,9,17102
+"Dec 27, 2026 @ 09:07:11.976",Windows-Host,Windows System error event,5,61102
+"Dec 27, 2026 @ 09:05:57.093",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 27, 2026 @ 09:02:59.456",Windows-Host,Service startup type was changed,3,61104
+"Dec 27, 2026 @ 09:00:53.458",Windows-Host,Service startup type was changed,3,61104
+"Dec 27, 2026 @ 08:56:56.453",Kali-Target,Successful login during weekend.,9,17102
+"Dec 27, 2026 @ 08:56:56.453",Kali-Target,PAM: Login session closed.,3,5502
+"Dec 27, 2026 @ 08:56:56.394",Kali-Target,Successful sudo to ROOT executed.,3,5402
+"Dec 27, 2026 @ 08:56:28.052",Kali-Target,Successful login during weekend.,9,17102
+"Dec 27, 2026 @ 08:56:28.051",Kali-Target,PAM: Login session closed.,3,5502
+"Dec 27, 2026 @ 08:56:28.003",Kali-Target,Successful sudo to ROOT executed.,3,5402
+"Dec 27, 2026 @ 08:56:07.942",Kali-Target,PAM: Login session closed.,3,5502
+"Dec 27, 2026 @ 08:56:07.932",Kali-Target,Successful login during weekend.,9,17102
+"Dec 27, 2026 @ 08:56:07.884",Kali-Target,Successful sudo to ROOT executed.,3,5402
+"Dec 27, 2026 @ 08:55:19.651",Kali-Target,PAM: Login session closed.,3,5502
+"Dec 27, 2026 @ 08:55:19.650",Kali-Target,Successful login during weekend.,9,17102
+"Dec 27, 2026 @ 08:55:19.649",Kali-Target,Successful sudo to ROOT executed.,3,5402
+"Dec 27, 2026 @ 08:55:05.682",Kali-Target,PAM: Login session closed.,3,5502
+"Dec 27, 2026 @ 08:55:05.682",Kali-Target,Successful login during weekend.,9,17102
+"Dec 27, 2026 @ 08:55:05.682",Kali-Target,Successful sudo to ROOT executed.,3,5402
+"Dec 27, 2026 @ 08:52:02.003",Windows-Host,Service startup type was changed,3,61104
+"Dec 27, 2026 @ 08:50:03.081",Windows-Host,,4,11
+"Dec 27, 2026 @ 08:22:24.203",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 27, 2026 @ 08:21:32.585",Windows-Host,The database engine attached a database.,3,60798
+"Dec 27, 2026 @ 08:21:32.554",Windows-Host,The database engine has completed recovery steps.,3,60809
+"Dec 27, 2026 @ 08:21:32.521",Windows-Host,The database engine is replaying log file C:\Winnt\system32\wins\j50.log.,3,60808
+"Dec 27, 2026 @ 08:21:32.412",Windows-Host,The database engine is initiating recovery steps.,3,60807
+"Dec 27, 2026 @ 08:21:32.394",Windows-Host,The database engine is starting a new instance.,3,60805
+"Dec 27, 2026 @ 08:21:22.682",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:22.679",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:22.677",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:22.674",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:22.671",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:22.668",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:22.666",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:22.663",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:22.661",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:22.659",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:22.656",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:22.654",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:22.651",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:22.648",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:22.646",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:22.643",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:22.640",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:22.638",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:22.635",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:22.633",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:22.632",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:22.628",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:22.626",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:22.624",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:22.622",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:22.619",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:22.616",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:22.613",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:22.610",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:22.608",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:22.607",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:21.663",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:21.660",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:21.658",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:21.655",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:21.654",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:21.651",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:21.649",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:21.647",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:21.645",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:21.642",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:21.640",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:21.639",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:21.639",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:21.630",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:21.628",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:21.625",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:21.622",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:21.619",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:21.617",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:21.614",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:21.611",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 27, 2026 @ 08:21:21.608",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:21.605",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:21.603",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:21.601",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:21.599",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:21.596",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:21.593",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:21.590",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:21.587",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:21.585",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:21.582",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:21.580",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:21.577",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:21.576",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:21.574",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:21.572",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:21.570",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:21.567",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:21.564",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:21.561",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:21.558",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:21.556",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:21.554",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:21.554",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:21.548",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:21.546",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:21.544",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:21.542",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:21.542",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.661",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.657",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.655",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.652",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.649",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.647",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.647",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.642",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.641",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.637",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.635",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.633",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.631",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.628",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.625",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.622",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.620",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.617",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.615",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.613",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.610",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.607",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.604",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.602",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.600",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.598",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.596",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.594",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.590",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.588",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.584",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.582",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.577",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.574",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.571",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.569",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.566",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.564",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.561",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.558",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.555",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.552",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.550",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.547",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.544",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.541",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.538",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.536",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.533",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:20.533",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.690",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.640",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.640",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.640",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.640",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.629",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.629",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.629",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.621",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.621",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.621",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.621",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.611",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.611",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.611",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.611",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.610",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.603",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.603",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.603",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.596",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.595",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.595",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.591",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.582",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.581",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.581",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.581",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.579",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.579",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.575",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.571",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.563",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.563",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.562",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.562",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.553",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.553",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.553",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.546",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.545",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.545",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.545",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.534",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.534",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.534",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.525",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.525",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.525",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:19.519",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.627",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.625",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.621",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.620",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.617",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.614",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.611",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.609",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.605",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.604",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.600",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.598",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.595",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.592",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.589",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.586",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.583",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.581",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.579",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.577",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.576",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.571",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.569",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.567",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.565",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.564",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.561",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.559",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.556",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.554",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.552",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.549",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.548",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.545",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.542",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.540",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.537",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.534",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.532",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.530",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.530",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.526",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.526",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.526",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.526",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.526",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.514",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.510",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.508",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:18.507",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:17.556",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:17.552",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:17.549",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:17.547",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:17.545",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:17.542",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:17.539",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:17.536",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:17.533",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:17.530",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:17.530",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:17.528",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:17.522",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:17.519",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:17.517",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:17.515",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:17.512",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:17.510",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:17.508",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:17.505",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:17.503",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:17.503",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 27, 2026 @ 08:21:17.201",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:21:17.197",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 27, 2026 @ 08:21:17.193",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 27, 2026 @ 08:21:17.188",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:21:17.184",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:21:17.184",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:17.178",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:21:17.176",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:21:17.167",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 27, 2026 @ 08:21:17.150",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 27, 2026 @ 08:21:16.910",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 27, 2026 @ 08:21:16.764",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 27, 2026 @ 08:21:16.592",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:16.592",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:16.586",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:16.583",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:16.581",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:16.578",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:16.575",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:16.572",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:21:16.569",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:16.569",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:21:15.652",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:21:15.651",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:21:15.649",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:21:15.649",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 27, 2026 @ 08:21:15.644",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:21:15.643",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 27, 2026 @ 08:21:14.074",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:14.071",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:14.068",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:14.066",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:14.065",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:14.061",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:14.058",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:14.056",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:21:14.053",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:14.053",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:21:13.897",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:13.894",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:13.892",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:13.889",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:13.886",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:13.884",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:13.883",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:13.880",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:21:13.877",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:13.876",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:21:13.798",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:13.795",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:13.793",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:13.790",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:13.787",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:13.784",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:13.782",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:13.781",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:21:13.778",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:13.777",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:21:12.254",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 27, 2026 @ 08:21:11.521",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 27, 2026 @ 08:21:09.517",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:09.516",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:09.397",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 27, 2026 @ 08:21:09.172",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:21:09.170",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 27, 2026 @ 08:21:09.167",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:21:09.166",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 27, 2026 @ 08:21:07.697",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:07.694",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:07.691",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:07.689",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:07.686",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:07.684",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:07.681",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:07.679",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:21:07.675",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:21:07.672",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:07.672",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:06.681",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:06.681",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:06.674",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:21:06.673",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:06.668",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:06.666",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:21:06.556",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:06.553",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:06.550",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:06.548",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:06.546",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:06.543",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:06.542",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:06.541",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:21:06.538",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:21:06.538",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:06.331",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:06.328",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:06.325",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:06.323",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:06.320",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:06.317",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:06.315",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:06.312",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:21:06.309",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:06.309",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:21:05.963",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 27, 2026 @ 08:21:05.960",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 27, 2026 @ 08:21:05.958",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 27, 2026 @ 08:21:04.336",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:04.333",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:04.330",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:04.328",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:04.325",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:04.322",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:04.319",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:04.316",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:21:04.314",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:21:04.311",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:04.308",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:04.305",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:04.303",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:04.300",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:04.298",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:21:04.294",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:04.293",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:21:04.134",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:04.132",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:04.129",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:04.129",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:03.147",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:03.143",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:03.141",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:03.138",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:21:03.135",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:21:03.132",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:03.130",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:03.128",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:03.125",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:03.121",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:03.118",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:21:03.115",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:21:03.115",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:21:02.303",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 27, 2026 @ 08:21:02.282",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:21:02.280",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 27, 2026 @ 08:21:01.386",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 27, 2026 @ 08:21:01.386",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:20:58.438",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:58.436",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:58.433",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:58.430",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:58.428",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:58.425",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:58.422",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:58.420",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:20:58.417",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:58.416",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:20:58.412",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:58.410",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:58.408",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:58.405",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:58.402",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:58.399",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:58.396",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:58.393",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:20:58.391",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:20:58.391",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:57.625",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:57.625",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:57.619",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:57.615",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:57.613",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:57.610",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:57.607",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:57.605",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:20:57.602",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:20:57.602",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:57.521",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:57.521",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:56.539",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:56.539",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:56.535",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:56.534",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:56.522",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:56.519",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:20:56.516",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:56.515",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:20:56.492",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:56.490",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:56.484",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:56.483",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:56.455",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:56.450",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:56.448",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:56.447",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:20:56.443",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:56.443",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:20:56.082",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:56.082",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:56.071",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:56.068",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:56.066",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:56.063",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:56.062",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:56.060",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:20:56.055",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:56.054",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:20:56.020",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:56.017",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:56.014",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:56.010",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:56.007",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:56.006",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:55.999",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:55.994",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:20:55.991",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:20:55.991",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:55.981",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:55.979",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:55.976",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:55.973",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:55.973",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:55.970",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:55.967",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:55.965",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:20:55.961",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:55.961",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:20:55.405",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:55.405",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.480",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.478",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.477",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.477",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.476",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.465",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:20:54.461",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:20:54.458",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.456",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.456",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.451",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.449",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.448",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:20:54.447",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.441",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.432",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.430",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.426",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.423",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:20:54.420",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.418",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.415",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.412",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.410",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.407",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:20:54.404",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.401",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.400",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.395",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.393",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.390",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:20:54.388",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.385",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.382",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.379",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:20:54.376",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:20:54.376",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.342",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:20:54.340",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 27, 2026 @ 08:20:54.265",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.263",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.261",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.260",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.260",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.234",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.231",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.230",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:20:54.227",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:20:54.227",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:54.173",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:20:53.189",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:20:53.184",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 27, 2026 @ 08:20:53.171",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:20:53.162",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:20:53.161",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 27, 2026 @ 08:20:53.134",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:20:53.133",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 27, 2026 @ 08:20:53.129",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:20:53.124",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:20:53.124",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:20:53.123",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:20:53.121",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:20:53.118",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:20:53.116",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:20:53.114",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:20:53.105",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:20:53.102",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:20:53.096",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:20:53.088",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:20:53.087",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:20:53.083",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:20:53.079",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:20:53.075",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:20:53.073",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:20:53.070",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:20:53.069",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:20:53.063",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:20:53.045",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:20:53.030",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:20:53.029",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:20:53.027",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 27, 2026 @ 08:20:53.016",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:20:53.016",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 27, 2026 @ 08:20:53.014",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 27, 2026 @ 08:20:52.568",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 27, 2026 @ 08:20:52.566",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:52.565",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:52.563",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:52.559",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:52.556",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:52.549",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:52.546",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:52.543",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:20:52.540",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 27, 2026 @ 08:20:52.539",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 27, 2026 @ 08:20:50.502",Kali-Target,PAM: Login session closed.,3,5502
+"Dec 27, 2026 @ 08:20:50.444",wazuh-server,Wazuh server started.,3,502
+"Dec 27, 2026 @ 08:20:49.096",Kali-Target,Host-based anomaly detection event (rootcheck).,7,510
+"Dec 27, 2026 @ 08:20:49.088",Kali-Target,Host-based anomaly detection event (rootcheck).,7,510
+"Dec 27, 2026 @ 08:20:49.070",Kali-Target,Host-based anomaly detection event (rootcheck).,7,510
+"Dec 27, 2026 @ 08:20:49.070",Kali-Target,Host-based anomaly detection event (rootcheck).,7,510
+"Dec 27, 2026 @ 08:20:49.025",Kali-Target,Host-based anomaly detection event (rootcheck).,7,510
+"Dec 27, 2026 @ 08:20:49.005",Kali-Target,Host-based anomaly detection event (rootcheck).,7,510
+"Dec 27, 2026 @ 08:20:46.787",Kali-Target,Wazuh agent started.,3,503
+"Dec 27, 2026 @ 08:20:44.706",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 27, 2026 @ 08:20:42.620",Windows-Host,Special privileges assigned to new logon.,3,67028
+"Dec 27, 2026 @ 08:20:42.619",Windows-Host,Windows Workstation Logon Success,3,60118
+"Dec 27, 2026 @ 08:20:42.619",Windows-Host,Windows Workstation Logon Success,3,60118
+"Dec 27, 2026 @ 08:20:42.324",Windows-Host,Non service account logged off.,3,67023
+"Dec 27, 2026 @ 08:20:42.323",Windows-Host,Non service account logged off.,3,67023
+"Dec 27, 2026 @ 08:20:42.299",Windows-Host,Non service account logged off.,3,67023
+"Dec 27, 2026 @ 08:20:42.267",Windows-Host,Windows User Logoff,3,60137
+"Dec 27, 2026 @ 08:20:42.267",Windows-Host,Special privileges assigned to new logon.,3,67028
+"Dec 27, 2026 @ 08:20:42.251",Windows-Host,Special privileges assigned to new logon.,3,67028
+"Dec 27, 2026 @ 08:20:42.248",Windows-Host,Non network or service local logon.,3,67022
+"Dec 27, 2026 @ 08:20:42.247",Windows-Host,Non network or service local logon.,3,67022
+"Dec 27, 2026 @ 08:20:42.241",Windows-Host,Non network or service local logon.,3,67022
+"Dec 27, 2026 @ 08:20:41.976",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 27, 2026 @ 08:20:41.955",Windows-Host,SessionEnv was unavailable to handle a notification event.,5,60775
+"Dec 27, 2026 @ 08:20:41.950",Windows-Host,SessionEnv was unavailable to handle a critical notification event.,7,60776
+"Dec 27, 2026 @ 08:20:41.936",Windows-Host,SessionEnv was unavailable to handle a notification event.,5,60775
+"Dec 27, 2026 @ 08:20:41.935",Windows-Host,WSearch was unavailable to handle a notification event.,5,60775
+"Dec 27, 2026 @ 08:20:41.913",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 27, 2026 @ 08:20:41.910",Windows-Host,The database engine attached a database.,3,60798
+"Dec 27, 2026 @ 08:20:41.887",Windows-Host,The database engine has completed recovery steps.,3,60809
+"Dec 27, 2026 @ 08:20:41.884",Windows-Host,The database engine is replaying log file C:\Winnt\system32\wins\j50.log.,3,60808
+"Dec 27, 2026 @ 08:20:41.877",Windows-Host,The database engine is initiating recovery steps.,3,60807
+"Dec 27, 2026 @ 08:20:41.872",Windows-Host,The database engine is starting a new instance.,3,60805
+"Dec 27, 2026 @ 08:20:41.851",Windows-Host,SessionEnv was unavailable to handle a notification event.,5,60775
+"Dec 27, 2026 @ 08:20:41.843",Windows-Host,SessionEnv was unavailable to handle a critical notification event.,7,60776
+"Dec 27, 2026 @ 08:20:41.842",Windows-Host,SessionEnv was unavailable to handle a notification event.,5,60775
+"Dec 27, 2026 @ 08:20:41.841",Windows-Host,WSearch was unavailable to handle a notification event.,5,60775
+"Dec 27, 2026 @ 08:20:41.441",Windows-Host,Windows audit failure event,5,60104
+"Dec 27, 2026 @ 08:20:41.433",Windows-Host,Windows audit failure event,5,60104
+"Dec 27, 2026 @ 08:20:40.599",Windows-Host,Non service account logged off.,3,67023
+"Dec 27, 2026 @ 08:20:40.591",Windows-Host,Non service account logged off.,3,67023
+"Dec 27, 2026 @ 08:20:40.586",Windows-Host,Special privileges assigned to new logon.,3,67028
+"Dec 27, 2026 @ 08:20:40.583",Windows-Host,Windows Workstation Logon Success,3,60118
+"Dec 27, 2026 @ 08:20:40.580",Windows-Host,Windows Workstation Logon Success,3,60118
+"Dec 27, 2026 @ 08:20:40.237",Windows-Host,Special privileges assigned to new logon.,3,67028
+"Dec 27, 2026 @ 08:20:40.237",Windows-Host,Windows Workstation Logon Success,3,60118
+"Dec 27, 2026 @ 08:20:40.225",Windows-Host,Windows Workstation Logon Success,3,60118
+"Dec 27, 2026 @ 08:20:40.170",Windows-Host,Non service account logged off.,3,67023
+"Dec 27, 2026 @ 08:20:40.170",Windows-Host,Non service account logged off.,3,67023
+"Dec 27, 2026 @ 08:20:40.163",Windows-Host,Non service account logged off.,3,67023
+"Dec 27, 2026 @ 08:20:40.118",Windows-Host,Windows User Logoff,3,60137
+"Dec 27, 2026 @ 08:20:40.118",Windows-Host,Special privileges assigned to new logon.,3,67028
+"Dec 27, 2026 @ 08:20:40.113",Windows-Host,Special privileges assigned to new logon.,3,67028
+"Dec 27, 2026 @ 08:20:40.109",Windows-Host,Non network or service local logon.,3,67022
+"Dec 27, 2026 @ 08:20:40.107",Windows-Host,Non network or service local logon.,3,67022
+"Dec 27, 2026 @ 08:20:40.103",Windows-Host,Non network or service local logon.,3,67022
+"Dec 27, 2026 @ 08:20:39.913",Windows-Host,Service startup type was changed,3,61104
+"Dec 26, 2026 @ 16:14:44.053",Kali-Target,Wazuh agent stopped.,3,506
+"Dec 26, 2026 @ 16:14:44.053",Kali-Target,Wazuh agent stopped.,3,506
+"Dec 26, 2026 @ 16:14:44.046",Kali-Target,PAM: Login session closed.,3,5502
+"Dec 26, 2026 @ 16:14:44.046",Kali-Target,PAM: Login session closed.,3,5502
+"Dec 26, 2026 @ 16:13:26.424",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:26.424",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.543",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.540",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.537",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.533",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.531",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.529",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.529",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.529",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.519",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.517",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.514",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.511",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.508",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.506",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.503",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.502",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.496",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.495",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.495",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.495",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.486",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.484",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.481",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.478",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.475",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.473",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.470",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.468",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.466",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.462",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.459",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.457",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.454",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.451",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.448",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.445",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.442",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.439",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.437",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.434",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.432",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.431",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.427",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.424",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.421",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.420",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.419",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.418",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.408",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:25.406",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:24.442",Windows-Host,Registry Key Entry Deleted.,5,597
+"Dec 26, 2026 @ 16:13:24.440",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.438",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.437",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.432",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.430",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.425",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.425",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.413",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.409",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.406",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.404",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.401",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.399",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.395",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.393",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.391",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.390",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.385",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.383",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.380",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.377",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.375",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.375",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.370",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.367",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.365",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.362",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.359",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.357",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.354",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.349",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.346",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.344",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.341",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.338",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.335",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.334",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.330",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.328",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.324",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.322",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.318",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.316",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.315",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.312",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.309",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.306",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.304",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:24.303",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.410",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.407",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.404",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.401",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.398",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.395",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.392",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.389",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.387",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.386",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.384",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.381",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.379",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.376",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.373",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.371",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.368",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.367",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.363",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.361",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.359",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.357",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.354",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.351",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.348",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.345",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.342",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.340",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.337",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.334",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.331",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.329",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.325",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.323",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.320",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.317",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.314",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.311",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.308",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.306",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.304",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.302",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.299",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.296",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.293",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.290",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.287",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.286",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.286",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:23.285",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.397",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.394",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.391",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.388",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.387",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.383",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.382",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.380",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.377",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.375",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.372",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.370",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.367",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.365",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.362",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.361",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.360",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.357",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.353",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.350",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.348",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.345",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.342",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.339",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.336",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.333",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.331",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.328",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.326",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.323",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.321",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.319",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.316",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.314",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.312",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.311",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.306",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.304",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.300",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.296",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.293",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.290",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.288",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.286",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.283",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.279",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.278",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.274",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.272",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:22.271",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.385",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.382",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.379",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.377",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.375",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.373",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.371",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.367",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.364",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.361",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.359",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.356",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.354",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.352",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.351",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.348",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.347",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.344",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.341",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.339",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.335",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.334",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.330",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.327",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.325",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.325",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.322",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.319",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.316",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.312",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.309",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.306",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.303",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.301",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.298",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.296",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.293",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.291",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.288",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.285",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.283",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.280",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.277",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.277",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.274",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.271",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.268",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.265",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.262",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:21.261",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:20.295",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:20.294",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:20.291",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:20.290",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:20.289",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:20.288",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:20.279",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:20.277",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:20.274",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:20.271",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:20.269",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:20.267",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:20.264",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:20.261",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:20.259",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:20.257",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:20.257",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:20.255",Windows-Host,Registry Value Entry Deleted.,5,751
+"Dec 26, 2026 @ 16:13:19.563",Kali-Target,Host-based anomaly detection event (rootcheck).,7,510
+"Dec 26, 2026 @ 16:13:19.543",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:13:19.542",Kali-Target,Host-based anomaly detection event (rootcheck).,7,510
+"Dec 26, 2026 @ 16:13:19.531",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:19.526",Kali-Target,Host-based anomaly detection event (rootcheck).,7,510
+"Dec 26, 2026 @ 16:13:19.522",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:19.512",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:13:19.504",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:19.503",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:13:19.501",Kali-Target,Host-based anomaly detection event (rootcheck).,7,510
+"Dec 26, 2026 @ 16:13:19.494",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:13:19.487",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:13:19.481",Kali-Target,Host-based anomaly detection event (rootcheck).,7,510
+"Dec 26, 2026 @ 16:13:19.476",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:19.469",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:19.449",Kali-Target,Host-based anomaly detection event (rootcheck).,7,510
+"Dec 26, 2026 @ 16:13:18.835",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:18.447",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:18.096",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:18.091",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:18.088",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:18.085",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:18.083",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:18.080",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:18.078",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:18.077",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:13:18.074",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:13:18.074",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:17.789",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:17.260",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:17.132",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:16.682",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:16.091",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:13:16.091",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:16.091",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:13:16.061",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:13:16.060",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:13:16.060",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:15.049",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:13:15.048",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:15.021",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:13:15.017",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:15.005",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:13:15.004",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:14.940",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:14.938",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.935",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.933",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.930",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.927",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.924",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.923",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.923",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.918",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.916",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.912",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.909",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.905",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.903",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.901",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.898",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.898",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.893",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.891",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.888",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.885",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.882",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.881",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.879",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:14.877",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.874",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.872",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.869",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.867",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.864",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.862",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.860",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.858",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.855",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.852",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.849",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.847",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.844",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.842",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.840",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.838",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.834",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:14.834",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.921",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.919",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.916",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.913",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:13:13.911",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.910",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.909",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.908",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.908",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.899",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.892",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.890",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.887",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:13:13.885",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.882",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.880",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.877",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.875",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.873",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.871",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.869",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.865",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.863",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.860",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.858",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.856",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.852",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.850",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:13.846",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.845",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.843",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.838",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.835",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.832",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.829",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.826",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.823",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.820",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.819",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.812",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.809",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.807",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.805",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.802",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.799",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.796",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.794",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.792",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.789",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:13.789",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.871",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:12.871",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.863",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.860",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.857",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.854",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.851",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.848",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.845",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.842",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.839",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.837",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.834",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.832",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.831",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.829",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.827",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:13:12.824",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.821",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.818",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.815",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.813",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.811",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.809",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.805",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.802",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.800",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.798",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.795",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.793",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.790",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.787",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.784",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.782",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.779",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.778",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.777",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.773",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.771",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.769",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.766",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:13:12.765",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.762",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.759",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.756",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.753",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.752",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.749",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.748",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:12.747",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.889",Kali-Target,Wazuh agent started.,3,503
+"Dec 26, 2026 @ 16:13:11.841",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.838",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.836",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.832",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.830",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.828",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.825",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.822",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.820",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.818",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.816",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.813",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.810",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.808",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.807",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:13:11.804",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.801",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.799",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.798",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.796",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.794",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.791",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.788",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.785",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.783",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.783",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.783",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.782",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.776",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.768",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.767",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.763",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.761",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.758",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.755",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.753",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.751",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.748",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.746",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:11.743",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.740",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.738",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.735",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.732",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.729",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.726",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:13:11.724",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.721",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.719",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:11.719",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:10.875",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:10.869",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:10.868",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:13:10.864",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:10.863",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:10.863",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:10.862",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:10.846",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:10.829",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:10.828",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:10.827",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:10.825",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:10.823",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:10.819",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:10.814",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:10.813",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:10.813",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:10.808",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:10.808",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:10.807",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:10.806",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:10.800",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:10.791",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:10.774",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:10.773",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:10.763",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:10.762",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:13:10.753",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:10.752",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:10.746",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:13:10.741",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:13:10.735",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:13:10.714",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:10.712",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:13:10.695",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:13:10.690",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:13:10.677",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:13:10.675",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:13:10.671",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:13:10.671",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:13:10.671",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:13:10.663",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:13:10.661",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:13:10.661",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:09.797",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:09.793",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:09.790",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:09.788",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:09.785",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:09.785",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:08.781",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:08.781",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:13:08.775",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:08.775",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:13:08.579",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:08.574",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:08.572",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:08.568",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:08.567",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:08.563",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:08.560",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:08.557",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:13:08.551",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:13:08.551",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:08.446",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:08.444",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:08.442",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:08.438",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:08.437",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:08.435",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:08.423",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:08.421",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:13:08.417",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:08.417",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:13:08.195",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:07.578",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:07.550",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:07.488",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:07.408",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:13:07.407",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:13:07.380",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:13:07.379",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:13:07.373",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:13:07.372",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:13:07.371",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:13:07.352",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:13:07.346",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:13:07.345",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:13:07.342",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:13:07.337",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:06.977",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:13:06.968",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:06.005",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:05.997",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:05.994",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:05.993",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:05.942",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:05.939",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:05.938",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:05.937",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:04.939",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:04.937",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:04.934",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:04.934",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:04.831",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:04.818",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:04.780",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:04.777",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:04.774",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:04.774",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:04.699",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:04.679",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:13:04.675",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:04.673",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:13:04.673",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:04.282",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:03.746",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:03.744",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:03.740",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:03.737",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:03.734",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:03.731",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:03.728",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:03.726",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:13:03.723",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:13:03.720",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:03.715",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:03.712",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:03.710",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:03.708",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:03.706",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:13:03.702",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:03.702",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:13:03.552",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:03.549",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:03.546",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:03.543",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:03.540",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:03.537",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:03.534",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:03.532",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:13:03.529",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:03.528",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:13:03.254",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:03.251",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:03.248",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:03.247",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:03.244",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:03.241",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:03.241",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:02.239",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:13:02.235",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:13:02.235",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:13:01.661",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:01.656",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:01.644",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:13:01.643",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:01.589",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:13:01.589",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:59.789",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:59.785",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:59.159",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:59.152",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:59.149",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:59.146",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:59.143",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:59.140",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:59.131",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:59.128",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:59.125",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:59.124",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:59.123",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:59.122",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:59.121",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:59.112",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:59.110",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:59.109",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:59.104",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:59.103",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:58.892",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:58.889",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:58.887",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:58.884",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:58.883",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:58.880",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:58.878",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:58.876",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:58.874",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:58.871",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:58.868",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:58.866",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:58.863",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:58.860",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:58.859",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:58.853",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:58.853",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:57.751",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:57.706",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:57.704",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:57.704",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:55.891",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:55.890",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:53.476",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:53.473",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:53.473",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:53.137",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:53.041",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:53.039",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:53.038",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:52.851",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:52.848",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:52.845",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:52.843",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:52.841",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:52.837",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:52.835",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:52.832",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:52.829",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:52.827",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:52.824",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:52.822",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:52.819",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:52.816",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:52.814",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:52.811",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:52.808",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:52.806",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:52.802",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:52.802",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:52.738",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:51.867",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:51.867",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:51.867",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:51.859",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:51.856",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:51.852",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:51.849",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:51.846",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:51.843",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:51.843",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:51.843",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:51.839",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:51.831",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:51.828",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:51.828",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:51.828",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:51.820",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:51.817",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:51.815",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:51.814",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:50.859",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:50.859",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:50.859",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:50.852",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:50.850",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:50.848",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:50.848",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:50.848",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:50.840",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:50.837",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:50.836",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:50.836",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:50.836",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:50.827",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:50.824",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:50.821",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:50.818",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:50.818",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:50.818",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:50.810",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:50.807",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:50.802",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:50.800",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:50.798",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:50.795",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:50.792",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:50.789",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:50.786",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:50.783",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:50.781",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:50.778",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:50.775",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:50.772",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:50.769",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:50.766",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:50.765",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:50.764",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:50.759",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:50.757",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:50.755",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:50.754",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:50.672",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:50.669",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:50.666",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:50.664",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:50.661",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:50.658",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:50.655",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:50.654",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:50.652",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:49.651",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:49.623",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:49.618",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:49.614",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:49.611",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:49.608",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:49.603",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:49.582",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:49.582",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:49.579",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:49.578",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:49.197",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:49.196",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:49.192",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:49.189",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:49.187",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:49.184",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:49.182",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:49.180",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:49.177",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:49.177",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:49.160",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:49.158",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:49.157",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:49.155",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:49.153",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:49.150",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:49.147",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:49.145",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:49.142",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:49.135",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:49.132",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:49.130",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:49.128",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:49.126",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:49.123",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:49.121",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:49.118",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:49.116",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:49.112",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:49.112",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:49.027",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:49.026",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:48.912",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:48.911",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:48.907",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:48.905",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:48.900",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:48.899",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:48.780",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:47.941",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:47.910",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:47.909",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:47.907",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:47.905",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:47.902",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:47.898",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:47.893",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:47.891",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:47.891",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:47.889",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:47.887",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:47.877",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:47.874",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:47.873",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:47.866",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:47.865",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:47.857",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:47.847",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:47.834",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:47.810",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:47.774",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:47.746",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:47.732",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:47.704",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:47.692",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:47.681",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:47.671",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:47.660",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:47.647",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:47.643",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:47.636",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:47.628",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:47.625",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:47.616",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:47.613",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:47.598",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:47.567",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:47.557",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:47.542",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:47.528",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:47.526",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:47.526",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:47.501",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:47.496",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:47.494",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:47.491",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:47.490",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:47.488",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:47.487",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:46.508",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:46.505",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:46.502",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:46.500",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:46.497",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:46.495",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:46.492",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:46.490",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:46.487",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:46.484",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:46.483",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:46.481",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:46.479",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:46.477",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:46.474",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:46.472",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:46.469",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:46.468",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:46.420",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:46.415",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:46.230",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:46.218",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:46.215",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:46.212",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:46.210",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:46.206",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:46.202",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:46.202",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:46.198",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:46.197",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:46.130",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:46.088",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:46.087",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:46.081",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:46.031",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:46.030",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:46.001",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:46.001",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:45.953",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:45.952",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:45.949",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:45.947",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:45.943",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:45.942",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:45.941",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:45.929",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:45.926",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:45.925",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:45.923",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:45.922",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:44.958",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:44.956",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:44.954",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:44.952",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:44.950",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:44.950",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:44.948",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:44.948",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:44.946",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:44.944",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:44.939",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:44.936",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:44.935",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:44.932",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:44.931",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:44.926",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:44.924",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:44.921",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:44.918",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:44.916",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:44.913",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:44.912",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:44.909",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:44.906",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:44.904",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:44.899",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:44.896",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:44.889",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:44.887",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:44.882",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:44.882",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:44.877",Windows-Host,Registry Value Integrity Checksum Changed,5,750
+"Dec 26, 2026 @ 16:12:44.875",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:44.330",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:44.327",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:44.325",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:44.320",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:44.317",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:44.314",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:44.306",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:44.303",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:44.303",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:44.299",Windows-Host,Registry Value Entry Added to the System,5,752
+"Dec 26, 2026 @ 16:12:44.298",Windows-Host,Registry Key Entry Added to the System,5,598
+"Dec 26, 2026 @ 16:12:39.177",Windows-Host,Service startup type was changed,3,61104
+"Dec 26, 2026 @ 16:12:38.118",Windows-Host,Non service account logged off.,3,67023
+"Dec 26, 2026 @ 16:12:38.116",Windows-Host,Non service account logged off.,3,67023
+"Dec 26, 2026 @ 16:12:38.113",Windows-Host,Special privileges assigned to new logon.,3,67028
+"Dec 26, 2026 @ 16:12:38.111",Windows-Host,Windows Workstation Logon Success,3,60118
+"Dec 26, 2026 @ 16:12:38.111",Windows-Host,Windows Workstation Logon Success,3,60118
+"Dec 26, 2026 @ 16:12:36.173",Windows-Host,Special privileges assigned to new logon.,3,67028
+"Dec 26, 2026 @ 16:12:36.167",Windows-Host,Windows Workstation Logon Success,3,60118
+"Dec 26, 2026 @ 16:12:36.159",Windows-Host,Windows Workstation Logon Success,3,60118
+"Dec 26, 2026 @ 16:12:36.094",Windows-Host,Non service account logged off.,3,67023
+"Dec 26, 2026 @ 16:12:36.077",Windows-Host,Non service account logged off.,3,67023
+"Dec 26, 2026 @ 16:12:36.067",Windows-Host,Non service account logged off.,3,67023
+"Dec 26, 2026 @ 16:12:35.994",Windows-Host,Windows User Logoff,3,60137
+"Dec 26, 2026 @ 16:12:35.965",Windows-Host,Special privileges assigned to new logon.,3,67028
+"Dec 26, 2026 @ 16:12:35.962",Windows-Host,Special privileges assigned to new logon.,3,67028
+"Dec 26, 2026 @ 16:12:35.958",Windows-Host,Non network or service local logon.,3,67022
+"Dec 26, 2026 @ 16:12:35.945",Windows-Host,Non network or service local logon.,3,67022
+"Dec 26, 2026 @ 16:12:35.927",Windows-Host,Non network or service local logon.,3,67022
+"Dec 26, 2026 @ 16:12:35.124",Windows-Host,,4,11
+"Dec 26, 2026 @ 16:12:34.802",Windows-Host,Special privileges assigned to new logon.,3,67028
+"Dec 26, 2026 @ 16:12:34.800",Windows-Host,Windows Workstation Logon Success,3,60118
+"Dec 26, 2026 @ 16:12:34.797",Windows-Host,Windows Workstation Logon Success,3,60118
+"Dec 26, 2026 @ 16:12:34.771",Windows-Host,Non service account logged off.,3,67023
+"Dec 26, 2026 @ 16:12:34.766",Windows-Host,Non service account logged off.,3,67023
+"Dec 26, 2026 @ 16:12:34.763",Windows-Host,Non service account logged off.,3,67023
+"Dec 26, 2026 @ 16:12:34.715",Windows-Host,Windows User Logoff,3,60137
+"Dec 26, 2026 @ 16:12:34.713",Windows-Host,Special privileges assigned to new logon.,3,67028
+"Dec 26, 2026 @ 16:12:34.711",Windows-Host,Special privileges assigned to new logon.,3,67028
+"Dec 26, 2026 @ 16:12:34.708",Windows-Host,Non network or service local logon.,3,67022
+"Dec 26, 2026 @ 16:12:34.706",Windows-Host,Non network or service local logon.,3,67022
+"Dec 26, 2026 @ 16:12:34.701",Windows-Host,Non network or service local logon.,3,67022
+"Dec 26, 2026 @ 16:12:32.516",Windows-Host,System time changed,5,60132
+"Dec 26, 2026 @ 16:12:32.503",Windows-Host,Non service account logged off.,3,67023
+"Dec 26, 2026 @ 16:12:32.502",Windows-Host,Non service account logged off.,3,67023
+"Dec 26, 2026 @ 16:12:32.500",Windows-Host,Special privileges assigned to new logon.,3,67028
+"Dec 26, 2026 @ 16:12:32.498",Windows-Host,Windows Workstation Logon Success,3,60118
+"Dec 26, 2026 @ 16:12:32.495",Windows-Host,Windows Workstation Logon Success,3,60118
+"Dec 26, 2026 @ 16:12:32.491",Windows-Host,Logon Failure - Unknown user or bad password,5,60122
+"Dec 26, 2026 @ 16:12:32.488",Windows-Host,Logon Failure - Unknown user or bad password,5,60122
+"Dec 26, 2026 @ 16:12:32.404",wazuh-server,Wazuh server started.,3,502
+"Dec 26, 2026 @ 16:12:32.310",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:32.066",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:31.715",Windows-Host,Registry Key Integrity Checksum Changed,5,594
+"Dec 26, 2026 @ 16:12:30.606",Windows-Host,Service startup type was changed,3,61104
+"Dec 26, 2026 @ 16:12:30.589",Windows-Host,Service startup type was changed,3,61104
+"Dec 26, 2026 @ 16:12:30.566",Windows-Host,Windows System error event,5,61102
+"Dec 26, 2026 @ 16:12:30.551",Windows-Host,Windows System error event,5,61102
+"Dec 26, 2026 @ 16:12:30.544",Windows-Host,Windows System error event,5,61102
+"Dec 26, 2026 @ 16:12:30.544",Windows-Host,Windows System error event,5,61102
+"Dec 26, 2026 @ 16:12:30.417",Windows-Host,System shutdown initiated.,3,67018
+"Dec 26, 2026 @ 16:12:30.414",Windows-Host,Name resolution for the name blockstream.info timed out,5,61109
+"Dec 26, 2026 @ 16:12:30.408",Windows-Host,Name resolution for the name gemini.google.com timed out,5,61109
+"Dec 26, 2026 @ 16:12:30.341",Windows-Host,Service startup type was changed,3,61104
+"Dec 26, 2026 @ 16:12:30.331",Windows-Host,Service startup type was changed,3,61104
+"Dec 26, 2026 @ 16:12:30.329",Windows-Host,Service startup type was changed,3,61104
+"Dec 26, 2026 @ 16:12:30.313",Windows-Host,Service startup type was changed,3,61104
+"Dec 26, 2026 @ 16:12:30.264",Windows-Host,Windows System error event,5,61102
+"Dec 26, 2026 @ 16:12:30.262",Windows-Host,Windows System error event,5,61102
+"Dec 26, 2026 @ 16:12:28.760",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 26, 2026 @ 16:12:28.752",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 26, 2026 @ 16:12:28.744",Windows-Host,The database engine attached a database.,3,60798
+"Dec 26, 2026 @ 16:12:28.728",Windows-Host,The database engine has completed recovery steps.,3,60809
+"Dec 26, 2026 @ 16:12:28.727",Windows-Host,The database engine is replaying log file C:\Winnt\system32\wins\j50.log.,3,60808
+"Dec 26, 2026 @ 16:12:28.717",Windows-Host,The database engine is initiating recovery steps.,3,60807
+"Dec 26, 2026 @ 16:12:28.712",Windows-Host,The database engine is starting a new instance.,3,60805
+"Dec 26, 2026 @ 16:12:28.688",Windows-Host,SessionEnv was unavailable to handle a notification event.,5,60775
+"Dec 26, 2026 @ 16:12:28.680",Windows-Host,SessionEnv was unavailable to handle a critical notification event.,7,60776
+"Dec 26, 2026 @ 16:12:28.676",Windows-Host,SessionEnv was unavailable to handle a notification event.,5,60775
+"Dec 26, 2026 @ 16:12:28.671",Windows-Host,WSearch was unavailable to handle a notification event.,5,60775
+"Dec 26, 2026 @ 16:12:28.659",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 26, 2026 @ 16:12:28.655",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 26, 2026 @ 16:12:28.641",Windows-Host,The database engine attached a database.,3,60798
+"Dec 26, 2026 @ 16:12:28.629",Windows-Host,The database engine has completed recovery steps.,3,60809
+"Dec 26, 2026 @ 16:12:28.624",Windows-Host,The database engine is replaying log file C:\Winnt\system32\wins\j50.log.,3,60808
+"Dec 26, 2026 @ 16:12:28.618",Windows-Host,The database engine is initiating recovery steps.,3,60807
+"Dec 26, 2026 @ 16:12:28.616",Windows-Host,The database engine is starting a new instance.,3,60805
+"Dec 26, 2026 @ 16:12:28.608",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 26, 2026 @ 16:12:28.589",Windows-Host,SessionEnv was unavailable to handle a notification event.,5,60775
+"Dec 26, 2026 @ 16:12:28.581",Windows-Host,SessionEnv was unavailable to handle a critical notification event.,7,60776
+"Dec 26, 2026 @ 16:12:28.577",Windows-Host,SessionEnv was unavailable to handle a notification event.,5,60775
+"Dec 26, 2026 @ 16:12:28.572",Windows-Host,WSearch was unavailable to handle a notification event.,5,60775
+"Dec 26, 2026 @ 16:12:28.552",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 26, 2026 @ 16:12:28.546",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 26, 2026 @ 16:12:28.539",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 26, 2026 @ 16:12:28.493",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 26, 2026 @ 16:12:28.486",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 26, 2026 @ 16:12:28.478",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 26, 2026 @ 16:12:28.472",Windows-Host,The VSS service is shutting down due to idle timeout.,5,60702
+"Dec 26, 2026 @ 16:12:28.448",Windows-Host,Restore point successfully created.,3,60718
+"Dec 26, 2026 @ 16:12:28.442",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 26, 2026 @ 16:12:28.434",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 26, 2026 @ 16:12:28.414",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 26, 2026 @ 16:12:28.409",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 26, 2026 @ 16:12:28.401",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 26, 2026 @ 16:12:28.390",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 26, 2026 @ 16:12:28.380",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 26, 2026 @ 16:12:28.373",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 26, 2026 @ 16:12:28.369",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 26, 2026 @ 16:12:28.357",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 26, 2026 @ 16:12:28.306",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 26, 2026 @ 16:12:28.298",Windows-Host,Software protection service scheduled successfully.,3,60642
+"Dec 26, 2026 @ 16:12:28.289",Windows-Host,Software protection service scheduled successfully.,3,60642
